@@ -1,0 +1,6 @@
+{
+  "name": "VivaBem – Lembrete de Medicamentos",
+  "description": "Organize seus medicamentos diários, acompanhe os próximos horários e receba lembretes de cada dose com tranquilidade.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
